@@ -1,0 +1,11 @@
+# Dataset config for YOLOv5
+path: /root/datasets/yolo # Root dataset directory
+
+train: images/train  # Path to training images folder (relative to 'path')
+val: images/val    # Path to validation images folder (relative to 'path')
+
+# Classes
+nc: 1  # Number of classes (adjust based on your dataset)
+
+# Class names
+names: ['Mosquito']  # Add your class names here
